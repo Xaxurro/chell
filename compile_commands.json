@@ -1,0 +1,17 @@
+[
+  {
+    "file": "main.c",
+    "arguments": [
+      "clang",
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-std=c23",
+      "main.c",
+      "-o",
+      "chell"
+    ],
+    "directory": "./build",
+    "output": "chell"
+  }
+]
